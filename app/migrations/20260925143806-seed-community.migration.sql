@@ -15,10 +15,10 @@ insert into users (email, passwordHash, displayName, role) values
 insert into messages (channelId, userId, userName, body, createdAt)
 select c.id, u.id, u.displayName, m.body, now() - m.ago
   from (values
-    ('announcements', 'maya', 'Glowhollow is live! Please keep conversations kind, and use #off-topic for anything that wanders.', interval '1 day 2 hours'),
+    ('announcements', 'maya', 'The team chat is live! Please keep conversations kind, and use #off-topic for anything that wanders.', interval '1 day 2 hours'),
     ('announcements', 'maya', 'New this week: attach an image to any message, and react with emoji. Mention someone with @name and they''ll get an email if they''re away.', interval '3 hours'),
 
-    ('general', 'maya', 'Welcome to Glowhollow, everyone 🔥 Pull up a chair and say hi.', interval '2 hours 58 minutes'),
+    ('general', 'maya', 'Welcome to the team chat, everyone 🔥 Pull up a chair and say hi.', interval '2 hours 58 minutes'),
     ('general', 'jonas', 'Hey all! Glad to be here.', interval '2 hours 55 minutes'),
     ('general', 'priya', 'Hi hi 👋 love the name.', interval '2 hours 54 minutes'),
     ('general', 'theo', 'Hi folks! @maya thanks for setting this up.', interval '2 hours 40 minutes'),
@@ -38,14 +38,14 @@ select c.id, u.id, u.displayName, m.body, now() - m.ago
 insert into reactions (messageId, userId, emoji)
 select msg.id, u.id, r.emoji
   from (values
-    ('Welcome to Glowhollow, everyone 🔥 Pull up a chair and say hi.', 'jonas', '🔥'),
-    ('Welcome to Glowhollow, everyone 🔥 Pull up a chair and say hi.', 'priya', '🔥'),
-    ('Welcome to Glowhollow, everyone 🔥 Pull up a chair and say hi.', 'theo', '❤️'),
+    ('Welcome to the team chat, everyone 🔥 Pull up a chair and say hi.', 'jonas', '🔥'),
+    ('Welcome to the team chat, everyone 🔥 Pull up a chair and say hi.', 'priya', '🔥'),
+    ('Welcome to the team chat, everyone 🔥 Pull up a chair and say hi.', 'theo', '❤️'),
     ('Anyone up for a video call on Thursday?', 'theo', '👍'),
     ('Anyone up for a video call on Thursday?', 'jonas', '👍'),
     ('Rereading The Hobbit. No shame.', 'theo', '😂'),
     ('Rereading The Hobbit. No shame.', 'priya', '❤️'),
-    ('Glowhollow is live! Please keep conversations kind, and use #off-topic for anything that wanders.', 'priya', '🎉')
+    ('The team chat is live! Please keep conversations kind, and use #off-topic for anything that wanders.', 'priya', '🎉')
   ) as r(body, author, emoji)
   join messages msg on msg.body = r.body
   join users u on u.displayName = r.author;

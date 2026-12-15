@@ -13,14 +13,12 @@
   place-items: center;
   width: 1.75rem;
   height: 1.75rem;
-  border-radius: var(--radius-md);
-  background: var(--accent);
-  color: var(--accent-ink);
+  color: var(--accent);
 }
 
 .logo-mark svg {
-  width: 1.05rem;
-  height: 1.05rem;
+  width: 1.75rem;
+  height: 1.75rem;
 }
 
 .logo.is-lg {
@@ -30,10 +28,9 @@
 .logo.is-lg .logo-mark {
   width: 2.5rem;
   height: 2.5rem;
-  border-radius: var(--radius-lg);
 }
 
 .logo.is-lg .logo-mark svg {
-  width: 1.5rem;
-  height: 1.5rem;
+  width: 2.5rem;
+  height: 2.5rem;
 }

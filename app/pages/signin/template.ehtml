@@ -56,8 +56,8 @@ function onPickDemo(form: SigninForm, login: DemoLogin) {
   private form: SigninForm = { email: "", password: "", error: "" },
 )>
   <head>
-    <title>Sign in · Glowhollow</title>
-    <meta name="description" content="Sign in to Glowhollow, a private chat for our community.">
+    <title>Sign in · Chat</title>
+    <meta name="description" content="Sign in to Chat, a private chat for our community.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

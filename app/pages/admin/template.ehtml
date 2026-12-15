@@ -122,8 +122,8 @@ function joined(d: Date): string {
   private state: Admin = { members, confirmRemove: "", confirming: false, error: "" },
 )>
   <head>
-    <title>Admin · Glowhollow</title>
-    <meta name="description" content="Manage Glowhollow channels and members.">
+    <title>Admin · Chat</title>
+    <meta name="description" content="Manage Chat channels and members.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

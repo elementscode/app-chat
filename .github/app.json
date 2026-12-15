@@ -1,0 +1,86 @@
+{
+  "app": "glowhollow",
+  "slug": "chat",
+  "name": "Chat",
+  "kind": "chat",
+  "lede": "An open source chat for a team or community, with channels, emoji reactions, image attachments and a list of who is online. You customize the chat with your AI agent as your community's needs change.",
+  "features": [
+    {
+      "title": "Channels",
+      "text": "Each topic gets its own channel in the sidebar. A message sent in a channel appears in every window that has the channel open."
+    },
+    {
+      "title": "Unread counts",
+      "text": "The sidebar shows the number of unread messages after each channel name. A New messages line marks where the person stopped reading."
+    },
+    {
+      "title": "Reactions",
+      "text": "A person reacts to a message with an emoji, and the reaction shows under the message with a count."
+    },
+    {
+      "title": "Image attachments",
+      "text": "A person attaches a PNG, JPEG, GIF or WebP image to a message."
+    },
+    {
+      "title": "Mentions",
+      "text": "Typing @ suggests members by name. A mentioned member who is offline gets an email with the message."
+    },
+    {
+      "title": "Presence and typing",
+      "text": "A member list shows who is online and who is offline, and a line under the message box shows who is typing. An admin creates, renames and archives channels and removes members."
+    }
+  ],
+  "shots": [
+    {
+      "key": "general",
+      "label": "Channel",
+      "text": "The general channel with its messages, emoji reactions, a mention and the member list on the right."
+    },
+    {
+      "key": "off-topic",
+      "label": "Unread messages",
+      "text": "A channel with a New messages line above the messages the person has not read yet."
+    },
+    {
+      "key": "image",
+      "label": "Image attachment",
+      "text": "A message in the announcements channel with a picture attached under its text."
+    },
+    {
+      "key": "delete",
+      "label": "Delete a message",
+      "text": "The dialog an admin sees before a message is deleted for everyone in the channel."
+    }
+  ],
+  "requests": [
+    "Add threaded replies to each message.",
+    "Add direct messages between two members.",
+    "Let members pin a message to the top of a channel."
+  ],
+  "parts": [
+    {
+      "title": "Live tables",
+      "text": "Channels, messages and unread counts update in every open window when a member sends, reacts or reads."
+    },
+    {
+      "title": "Channels",
+      "text": "Presence and typing indicators reach every member who has the channel open."
+    },
+    {
+      "title": "Sign-in and sessions",
+      "text": "Admin and member accounts, and a sign-up page for new members."
+    },
+    {
+      "title": "Jobs",
+      "text": "A background job sends the mention email."
+    },
+    {
+      "title": "Email",
+      "text": "The email that tells an offline member who mentioned them and where."
+    },
+    {
+      "title": "RPC functions",
+      "text": "The browser calls server functions directly, such as the function that removes a member."
+    }
+  ]
+}

@@ -371,8 +371,8 @@ function draftAttachment(file: File) {
   private draft: Draft = { body: "", sending: false },
 ) oninit={() => onInit(typing, presence, live)}>
   <head>
-    <title>#{currentChannel(channels, channelId)?.name ?? "channel"} · Glowhollow</title>
-    <meta name="description" content="Glowhollow channel">
+    <title>#{currentChannel(channels, channelId)?.name ?? "channel"} · Chat</title>
+    <meta name="description" content="Chat channel">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

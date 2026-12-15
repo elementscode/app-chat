@@ -1,0 +1,78 @@
+{
+  "base": "http://localhost:4122",
+  "out": "/Users/cmather/elements/projects/demos/_shots/chat",
+  "debugPort": 9422,
+  "steps": [
+    {
+      "goto": "/signin"
+    },
+    {
+      "type": "input[name=email]",
+      "text": "maya@glowhollow.test"
+    },
+    {
+      "type": "input[name=password]",
+      "text": "glowhollow123"
+    },
+    {
+      "click": "button[type=submit]"
+    },
+    {
+      "wait": 2000
+    },
+    {
+      "goto": "/",
+      "settle": 2500
+    },
+    {
+      "shot": "general"
+    },
+    {
+      "eval": "location.href = [...document.querySelectorAll('a[href^=\"/c/\"]')].find(a => a.textContent.includes('off-topic')).href"
+    },
+    {
+      "wait": 2500
+    },
+    {
+      "shot": "off-topic"
+    },
+    {
+      "eval": "location.href = [...document.querySelectorAll('a[href^=\"/c/\"]')].find(a => a.textContent.includes('announcements')).href"
+    },
+    {
+      "wait": 2500
+    },
+    {
+      "type": "form input[type=text]",
+      "text": "Sunset from the roof tonight"
+    },
+    {
+      "eval": "(async () => { const c=document.createElement('canvas'); c.width=900; c.height=520; const x=c.getContext('2d'); const g=x.createLinearGradient(0,0,900,520); g.addColorStop(0,'#f59e0b'); g.addColorStop(0.5,'#ec4899'); g.addColorStop(1,'#4f46e5'); x.fillStyle=g; x.fillRect(0,0,900,520); x.fillStyle='#fde68a'; x.beginPath(); x.arc(680,170,70,0,7); x.fill(); x.fillStyle='#1e1b4b'; x.beginPath(); x.moveTo(0,520); x.lineTo(0,400); x.lineTo(180,300); x.lineTo(330,390); x.lineTo(520,250); x.lineTo(720,380); x.lineTo(900,310); x.lineTo(900,520); x.fill(); const blob=await new Promise(r=>c.toBlob(r,'image/png')); const f=new File([blob],'sunset.png',{type:'image/png'}); const dt=new DataTransfer(); dt.items.add(f); const i=document.querySelector('input[type=file]'); i.files=dt.files; i.dispatchEvent(new Event('change',{bubbles:true})); i.dispatchEvent(new Event('input',{bubbles:true})); return i.files.length })()"
+    },
+    {
+      "wait": 800
+    },
+    {
+      "click": "form button[type=submit]",
+      "settle": 3500
+    },
+    {
+      "shot": "image"
+    },
+    {
+      "eval": "location.href = [...document.querySelectorAll('a[href^=\"/c/\"]')].find(a => a.textContent.includes('general')).href"
+    },
+    {
+      "wait": 2500
+    },
+    {
+      "eval": "(() => { const b=[...document.querySelectorAll('button')].filter(b=>b.getAttribute('aria-label')==='Delete message'); b[3].click(); return b.length })()"
+    },
+    {
+      "wait": 900
+    },
+    {
+      "shot": "delete"
+    }
+  ]
+}

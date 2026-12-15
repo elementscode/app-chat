@@ -30,8 +30,8 @@ function onSubmit(form: SignupPageForm) {
   private form: SignupPageForm = { email: "", password: "", displayName: "", error: "" },
 )>
   <head>
-    <title>Create an account · Glowhollow</title>
-    <meta name="description" content="Join Glowhollow with an email and password.">
+    <title>Create an account · Chat</title>
+    <meta name="description" content="Join Chat with an email and password.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>
