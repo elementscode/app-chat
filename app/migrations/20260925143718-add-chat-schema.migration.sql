@@ -1,4 +1,4 @@
--- add glowhollow schema
+-- add chat schema
 
 create or replace function touchUpdatedAt()
 returns trigger

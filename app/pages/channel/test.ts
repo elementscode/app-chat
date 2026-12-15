@@ -19,7 +19,7 @@ test("channel", async () => {
 
   test("a message is unread for everyone but its author", async () => {
     loginAs(jonas);
-    let msg = messages.view({ channelId: general.id }).insert({ body: "hello glowhollow" });
+    let msg = messages.view({ channelId: general.id }).insert({ body: "hello chat" });
 
     equal(unread(jonas.id, general.id), 0);
     equal(unread(maya.id, general.id), 1);
@@ -30,7 +30,7 @@ test("channel", async () => {
     `.firstOrThrow();
 
     equal(row.userName, jonas.displayName);
-    equal(row.body, "hello glowhollow");
+    equal(row.body, "hello chat");
   });
 
   test("the author comes from the session, not the payload", async () => {

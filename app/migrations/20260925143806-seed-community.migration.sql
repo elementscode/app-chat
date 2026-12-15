@@ -7,10 +7,10 @@ insert into channels (name, topic, createdAt) values
 
 -- Every seeded login shares one password, listed on the sign-in page.
 insert into users (email, passwordHash, displayName, role) values
-  ('maya@glowhollow.test', crypt('glowhollow123', genSalt('bf', 12)), 'maya', 'admin'),
-  ('jonas@glowhollow.test', crypt('glowhollow123', genSalt('bf', 12)), 'jonas', 'member'),
-  ('priya@glowhollow.test', crypt('glowhollow123', genSalt('bf', 12)), 'priya', 'member'),
-  ('theo@glowhollow.test', crypt('glowhollow123', genSalt('bf', 12)), 'theo', 'member');
+  ('maya@example.com', crypt('demo123', genSalt('bf', 12)), 'maya', 'admin'),
+  ('jonas@example.com', crypt('demo123', genSalt('bf', 12)), 'jonas', 'member'),
+  ('priya@example.com', crypt('demo123', genSalt('bf', 12)), 'priya', 'member'),
+  ('theo@example.com', crypt('demo123', genSalt('bf', 12)), 'theo', 'member');
 
 insert into messages (channelId, userId, userName, body, createdAt)
 select c.id, u.id, u.displayName, m.body, now() - m.ago

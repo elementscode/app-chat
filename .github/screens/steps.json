@@ -1,18 +1,17 @@
 {
-  "base": "http://localhost:4122",
-  "out": "/Users/cmather/elements/projects/demos/_shots/chat",
-  "debugPort": 9422,
+  "base": "http://localhost:4000",
+  "out": ".github/screens",
   "steps": [
     {
       "goto": "/signin"
     },
     {
       "type": "input[name=email]",
-      "text": "maya@glowhollow.test"
+      "text": "maya@example.com"
     },
     {
       "type": "input[name=password]",
-      "text": "glowhollow123"
+      "text": "demo123"
     },
     {
       "click": "button[type=submit]"

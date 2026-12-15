@@ -26,13 +26,13 @@ interface DemoLogin {
   role: string;
 }
 
-export const DEMO_PASSWORD = "glowhollow123";
+export const DEMO_PASSWORD = "demo123";
 
 export const DEMO_LOGINS: DemoLogin[] = [
-  { id: "maya", name: "maya", email: "maya@glowhollow.test", role: "admin" },
-  { id: "jonas", name: "jonas", email: "jonas@glowhollow.test", role: "member" },
-  { id: "priya", name: "priya", email: "priya@glowhollow.test", role: "member" },
-  { id: "theo", name: "theo", email: "theo@glowhollow.test", role: "member" },
+  { id: "maya", name: "maya", email: "maya@example.com", role: "admin" },
+  { id: "jonas", name: "jonas", email: "jonas@example.com", role: "member" },
+  { id: "priya", name: "priya", email: "priya@example.com", role: "member" },
+  { id: "theo", name: "theo", email: "theo@example.com", role: "member" },
 ];
 
 function onSubmit(form: SigninForm) {
